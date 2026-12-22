@@ -1,0 +1,10 @@
+{
+  "description": "A campus delivery prototype lets students order meals individually while pooling deliveries, and helps operations teams explore logistics, freshness, and unit economics.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}

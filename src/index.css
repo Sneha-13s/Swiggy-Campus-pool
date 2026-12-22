@@ -1,0 +1,94 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;650;700;750;800;850;900&display=swap');
+@import 'tailwindcss';
+
+@theme {
+  --font-sans: 'Inter', sans-serif;
+  --color-ink: #282c3f;
+  --color-muted: #626574;
+  --color-line: #e9e9eb;
+  --color-brand: #fc8019;
+  --color-rust: #9c3c08;
+  --color-paper: #f7f7f8;
+}
+
+@keyframes campus-copy {
+  from { opacity: 0; transform: translateY(9px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+@keyframes campus-glow {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+@keyframes campus-arrive {
+  0% { transform: translate(286px, -8px); opacity: 0; }
+  20% { opacity: 1; }
+  77% { transform: translate(-4px, 0); }
+  100% { transform: translate(0, 0); opacity: 1; }
+}
+@keyframes campus-wheel {
+  0% { transform: rotate(0deg); }
+  77% { transform: rotate(756deg); }
+  100% { transform: rotate(745deg); }
+}
+@keyframes campus-suspension {
+  0%, 100% { transform: translateY(0); }
+  26% { transform: translateY(-3px); }
+  42% { transform: translateY(1.5px); }
+  60% { transform: translateY(-2px); }
+  79% { transform: translateY(1.5px); }
+  90% { transform: translateY(-.75px); }
+}
+@keyframes campus-bag {
+  0%, 100% { transform: rotate(0); }
+  24% { transform: rotate(3deg); }
+  72% { transform: rotate(-2deg); }
+  87% { transform: rotate(.8deg); }
+}
+@keyframes campus-idle {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-1.1px); }
+}
+@keyframes campus-route {
+  from { stroke-dasharray: 1 1; stroke-dashoffset: 1; }
+  to { stroke-dasharray: 1 1; stroke-dashoffset: 0; }
+}
+@keyframes campus-pin {
+  0%, 100% { transform: translateY(0); }
+  32% { transform: translateY(-6px); }
+  58% { transform: translateY(0); }
+  73% { transform: translateY(-2px); }
+}
+@keyframes campus-pulse {
+  from { opacity: .65; transform: scale(.7); }
+  to { opacity: 0; transform: scale(2.8); }
+}
+@keyframes campus-motes {
+  0%, 100% { opacity: .65; transform: translateY(0); }
+  50% { opacity: .28; transform: translateY(-4px); }
+}
+
+@layer base {
+  html {
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body { background: #f7f7f8; color: #282c3f; }
+  button:not(:disabled), select, input[type='range'] { cursor: pointer; }
+
+  :where(a, button, input, select, textarea, summary, [role='button'], [role='tab']):focus-visible {
+    outline: 2px solid currentColor;
+    outline-offset: 2px;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      scroll-behavior: auto !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+}
