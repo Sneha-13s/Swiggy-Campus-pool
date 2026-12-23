@@ -5,6 +5,7 @@ import { type Assumptions, type Order, budgetLimit, clock, costs, defaults, filt
 import { Hero, pane, primary, secondary, Tag, Progress, SlotMark } from './ui'
 import { Dashboard } from './Dashboard'
 
+
 const idle = 'No recent student activity'
 const stepNames = ['Discover', 'Join Drop', 'Checkout', 'Track & Collect']
 const stepIcons = [Search, Users, CreditCard, PackageCheck]
